@@ -1,0 +1,7 @@
+<menu>
+    <VPN>
+        <WireGuard>
+            <PeerManager order="35" VisibleName="Peer Manager" url="/ui/wgpeermanager/"/>
+        </WireGuard>
+    </VPN>
+</menu>

@@ -1,0 +1,29 @@
+<model>
+    <mount>//OPNsense/wgpeermanager</mount>
+    <description>WireGuard Peer Manager</description>
+    <version>1.0.0</version>
+    <items>
+        <profiles>
+            <profile type="ArrayField">
+                <server type="TextField"/>
+                <endpoint type="TextField"/>
+                <routes type="TextField"/>
+                <dns type="TextField"/>
+            </profile>
+        </profiles>
+        <peers>
+            <peer type="ArrayField">
+                <client type="TextField"/>
+                <request_id type="TextField"/>
+                <server type="TextField"><Required>Y</Required></server>
+                <pubkey type="Base64Field"><Required>Y</Required></pubkey>
+                <expires type="IntegerField"><Default>0</Default><MinimumValue>0</MinimumValue></expires>
+                <privkey type="Base64Field"/>
+                <endpoint type="TextField"/>
+                <routes type="TextField"/>
+                <dns type="TextField"/>
+                <mtu type="TextField"/>
+            </peer>
+        </peers>
+    </items>
+</model>

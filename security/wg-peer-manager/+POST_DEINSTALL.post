@@ -1,0 +1,4 @@
+rm -f /var/run/wgpeermanager.status
+/usr/local/etc/rc.d/configd restart
+echo "Peer Manager removed. Native peers remain; automatic expiration is no longer enforced."
+/usr/local/bin/php -r 'require_once "/usr/local/opnsense/mvc/script/load_phalcon.php"; (new \OPNsense\Base\Menu\MenuSystem())->persist(false);'

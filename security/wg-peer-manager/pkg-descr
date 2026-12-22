@@ -1,0 +1,4 @@
+Create IPv4 clients for existing WireGuard instances, export configuration
+locally, and set optional deadlines for explicitly managed peers. Existing
+peers are read-only until adopted. Removing the plugin stops future expiry
+checks and leaves native peers in their current state.

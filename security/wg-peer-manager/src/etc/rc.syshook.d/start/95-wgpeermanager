@@ -1,0 +1,3 @@
+#!/bin/sh
+/usr/local/bin/php /usr/local/opnsense/scripts/wgpeermanager/schedule.php
+/usr/local/bin/php /usr/local/opnsense/scripts/wgpeermanager/worker.php expire

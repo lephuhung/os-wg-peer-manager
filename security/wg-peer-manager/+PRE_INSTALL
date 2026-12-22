@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+test -f /usr/local/opnsense/mvc/script/load_phalcon.php
+test -f /usr/local/opnsense/mvc/app/models/OPNsense/Wireguard/Client.xml
+test -x /usr/bin/wg
+test -x /usr/local/bin/php
+# Fail before installing on an unsupported native model.
+/usr/local/bin/php -r '
+$client = simplexml_load_file("/usr/local/opnsense/mvc/app/models/OPNsense/Wireguard/Client.xml");
+$server = simplexml_load_file("/usr/local/opnsense/mvc/app/models/OPNsense/Wireguard/Server.xml");
+foreach (["name", "enabled", "pubkey", "tunneladdress"] as $field) {
+    if (!isset($client->items->clients->client->$field)) exit(1);
+}
+foreach (["peers", "tunneladdress", "pubkey", "instance"] as $field) {
+    if (!isset($server->items->servers->server->$field)) exit(1);
+}
+'

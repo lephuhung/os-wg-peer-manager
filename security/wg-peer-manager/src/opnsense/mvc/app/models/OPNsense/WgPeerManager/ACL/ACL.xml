@@ -1,0 +1,15 @@
+<acl>
+    <page-wgpeermanager>
+        <name>VPN: WireGuard: Peer Manager (create, export, enable, expire)</name>
+        <patterns>
+            <pattern>ui/wgpeermanager/*</pattern>
+            <pattern>api/wgpeermanager/peer/*</pattern>
+        </patterns>
+    </page-wgpeermanager>
+    <page-wgpeermanager-admin>
+        <name>VPN: WireGuard: Peer Manager (adopt, permanently delete, clean up)</name>
+        <patterns>
+            <pattern>api/wgpeermanager/admin/*</pattern>
+        </patterns>
+    </page-wgpeermanager-admin>
+</acl>

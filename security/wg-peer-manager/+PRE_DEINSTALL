@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+# Removing the plugin leaves native peers and their current state intact.
+# Their future expiry will no longer be enforced; disable them before removal if required.
+/usr/local/bin/php /usr/local/opnsense/scripts/wgpeermanager/schedule.php remove
