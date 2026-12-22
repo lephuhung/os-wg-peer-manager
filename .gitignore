@@ -5,3 +5,5 @@
 *.key
 *.pem
 work/
+
+!security/wg-peer-manager/src/opnsense/service/conf/actions.d/actions_wgpeermanager.conf
